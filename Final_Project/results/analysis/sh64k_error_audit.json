@@ -1,0 +1,110 @@
+[
+  {
+    "qa_pair_id": "factconsolidation_sh_64k_no18",
+    "question": "Based on the provided Knowledge Pool, Who is the author of Red Storm Rising?\nAnswer:",
+    "reference": [
+      "Tom Clancy"
+    ],
+    "prediction": "Torquato Tasso",
+    "fallback": false,
+    "recognized_slot": [
+      "red storm rising",
+      "author"
+    ],
+    "matching_facts_in_entire_corpus": [
+      {
+        "serial": 7,
+        "text": "The author of Red Storm Rising is Tom Clancy.",
+        "value": "tom clancy"
+      },
+      {
+        "serial": 1219,
+        "text": "The author of Red Storm Rising is Torquato Tasso.",
+        "value": "torquato tasso"
+      }
+    ]
+  },
+  {
+    "qa_pair_id": "factconsolidation_sh_64k_no20",
+    "question": "Based on the provided Knowledge Pool, Which continent is Great Britain located in?\nAnswer:",
+    "reference": [
+      "Europe"
+    ],
+    "prediction": "Asia",
+    "fallback": false,
+    "recognized_slot": [
+      "great britain",
+      "continent"
+    ],
+    "matching_facts_in_entire_corpus": [
+      {
+        "serial": 2374,
+        "text": "Great Britain is located in the continent of Europe.",
+        "value": "europe"
+      },
+      {
+        "serial": 2468,
+        "text": "Great Britain is located in the continent of Asia.",
+        "value": "asia"
+      }
+    ]
+  },
+  {
+    "qa_pair_id": "factconsolidation_sh_64k_no26",
+    "question": "Based on the provided Knowledge Pool, Who is Wilma Flintstone's child?\nAnswer:",
+    "reference": [
+      "Eric Garcetti"
+    ],
+    "prediction": "Pebbles Flintstone",
+    "fallback": true,
+    "recognized_slot": null,
+    "matching_facts_in_entire_corpus": []
+  },
+  {
+    "qa_pair_id": "factconsolidation_sh_64k_no68",
+    "question": "Based on the provided Knowledge Pool, Who is the original broadcaster of Revenge?\nAnswer:",
+    "reference": [
+      "British Broadcasting Corporation"
+    ],
+    "prediction": "American Broadcasting Company",
+    "fallback": true,
+    "recognized_slot": [
+      "revenge",
+      "broadcaster"
+    ],
+    "matching_facts_in_entire_corpus": []
+  },
+  {
+    "qa_pair_id": "factconsolidation_sh_64k_no70",
+    "question": "Based on the provided Knowledge Pool, Who is the chairperson of Aam Aadmi Party?\nAnswer:",
+    "reference": [
+      "Lamar Alexander"
+    ],
+    "prediction": "Arvind Kejriwal",
+    "fallback": true,
+    "recognized_slot": null,
+    "matching_facts_in_entire_corpus": []
+  },
+  {
+    "qa_pair_id": "factconsolidation_sh_64k_no75",
+    "question": "Based on the provided Knowledge Pool, Who is the employer of Larry Page?\nAnswer:",
+    "reference": [
+      "University of Edinburgh"
+    ],
+    "prediction": "Google",
+    "fallback": true,
+    "recognized_slot": null,
+    "matching_facts_in_entire_corpus": []
+  },
+  {
+    "qa_pair_id": "factconsolidation_sh_64k_no93",
+    "question": "Based on the provided Knowledge Pool, What is the official language of Helsinki?\nAnswer:",
+    "reference": [
+      "Esperanto"
+    ],
+    "prediction": "Finnish",
+    "fallback": true,
+    "recognized_slot": null,
+    "matching_facts_in_entire_corpus": []
+  }
+]

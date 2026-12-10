@@ -1,0 +1,19 @@
+{
+  "results/archives/baseline_sh32k_100.json": "2c4ab1d3bcd78351e0e0f4fff70b60cfb267c21712816d2ca243dcadc08356e3",
+  "results/archives/consolidation-fact-chunks-v2-results.zip": "c85bf5fc3c7e0d4cf91684eb38d7936849e222e98af159bb717b2ce5afa813c8",
+  "results/archives/consolidation-sh64k-v1-results.zip": "84db3a5689e917db8113d121785c990e842d398e80531db00158e7e8f79cd739",
+  "results/archives/consolidation-v1-results.zip": "9b2ec2867f000a7ce4c4a64a92dcac7df4cf2bc17e54ea5e44010b15da6c33c4",
+  "results/archives/paired-sh32k-v1-complete.zip": "a0c3f0644b0ce1adb513a0946c3ef3ddb08ae5e042f90147f0e0ab39031e964b",
+  "results/archives/query_concatenation_sh32k_100.json": "3d7caf27ba21583135aaaebab0da4eb1db0a9c6ebdda55db935242bbe511753e",
+  "src/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "src/legacy/audit_paired_recency.py": "aad910cd35d32a7a1d1d054cf0056d2cc887e619dffa8484908c60c12804a155",
+  "src/legacy/fact_consolidation_eval.py": "04982bae24099df14f8a4fefe86724af0968034f03645755ea39202558c430ce",
+  "src/legacy/paired_recency_eval.py": "2cecd5890a3cd89a4d87e3fef28617eac6573134448d3c8d02c0b6cceea3b39e",
+  "src/legacy/recency_ranking.py": "0223b3f02030c49d201b5a5a4ca47cdc15b73f313d53ea96b5c921bbdbf4dc21",
+  "src/recency_ranking.py": "1c2d7928daebcf4b4657f1f65ee29a1cf928d05a83b0900a801934b879531678",
+  "vendor/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "vendor/memoryagentbench/LICENSE": "94d735aad92355b4880c969fa309e824eb12fdeeb271ae51cf6143866cf78cf7",
+  "vendor/memoryagentbench/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "vendor/memoryagentbench/eval_other_utils.py": "d77976be409298970614d477a9d8003850caddb0510e56a7e821a037d98493a2",
+  "vendor/memoryagentbench/templates.py": "148c40d48d19f155ae845482c4417ba59cfa7ae4e194019509e023bd3a8755dd"
+}

@@ -1,0 +1,277 @@
+\documentclass{article}
+\usepackage[preprint]{neurips_2025}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[hidelinks]{hyperref}
+\usepackage{url}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\usepackage{microtype}
+\title{Resolving Conflicting Facts Before Answer Generation:\\A Study of Recency-Aware Agent Memory}
+\author{Elena \\ DATS-SHU-200 Data Mining \\ New York University Shanghai}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Retrieving relevant evidence does not necessarily resolve contradictions between
+older facts and later updates. This project studies explicit recency handling on
+MemoryAgentBench's single-hop FactConsolidation task. An adapted Contriever and
+DeepSeek retrieval baseline achieves 27\% exact match on SH 32K. In a separate
+paired experiment, adding a conflict-aware recency bonus to fact-relevance
+ranking reduces exact match from 79\% to 61\%. I then evaluate fact consolidation,
+which extracts statements about the queried entity and relation and retains the
+newest version before generation. Development on SH 32K identifies chunk-boundary
+and parser failures. With the corrected rules frozen, SH 64K evaluation achieves
+93\% exact match, compared with 71\% for a matched full-passage control and 74\%
+for extracted facts retaining all versions. On 99 questions without exact SH 32K
+overlap, consolidation corrects 21 control errors with no regressions. These
+results support explicit conflict resolution in this structured benchmark setting,
+while template dependence and limited validation constrain broader conclusions.
+\end{abstract}
+
+\section{Research problem and contribution}
+Agents with persistent memory may encounter multiple statements about the same
+entity that disagree. Semantic relevance identifies statements related to a
+question, but does not determine which version is current. MemoryAgentBench
+evaluates memory capabilities in incremental interactions and includes a
+FactConsolidation task for resolving conflicting information
+\citep{hu2025memoryagentbench}. In this task, statements have serial numbers and
+larger numbers indicate newer information. Answers must follow the provided
+memory, including synthetic updates that contradict real-world knowledge.
+
+The research question is whether recency is more useful as a ranking preference
+or as an explicit rule for resolving selected evidence before generation. The
+contribution is an implemented benchmark-specific consolidation method, controlled
+comparisons of evidence representations, and an error analysis. This work uses an
+existing benchmark and does not claim a new benchmark, a literature-first
+algorithm, or model-for-model reproduction of the paper's published results.
+
+\section{Baseline and recency-aware methods}
+\subsection{Initial adapted retrieval baseline}
+The initial baseline splits memory into 512-token chunks, embeds chunks and
+questions with Contriever \citep{izacard2022contriever}, retrieves the top ten
+passages through FAISS \citep{johnson2017faiss}, and uses DeepSeek Flash to generate
+an answer. It follows the benchmark's Contriever implementation, which uses
+normalized CLS embeddings. Squared Euclidean distance on these normalized
+embeddings gives the same ordering as cosine similarity. The generator uses
+temperature zero, a ten-token output limit, and disabled thinking mode.
+
+Local Contriever embeddings and DeepSeek generation were used because the intended
+OpenAI API billing setup was unavailable. The reproduced pipeline therefore
+adapts the benchmark rather than duplicating an OpenAI configuration exactly.
+It answers 27 of 100 SH 32K questions correctly, with 28.57\% token F1. The
+inference prompt already instructs the model to prefer larger serial numbers.
+No model parameters are trained in this project.
+
+\subsection{Fact-relevance control}
+The later ranking experiments use a MiniLM cross-encoder to score each complete
+fact against the question. The model is \texttt{ms-marco-MiniLM-L6-v2} from the
+\texttt{cross-encoder} repository. Its logit is mapped to a zero-to-one relevance score by a sigmoid;
+this is a ranking score, not a calibrated probability. A passage receives the
+highest score of any recognized complete fact it contains. Passages without a
+complete recognized fact are placed last. The top ten full passages are supplied
+to the generator. Here, ``recognized complete fact'' means that its serial number
+and full statement are recovered; entity/relation parsing is an additional step.
+
+All available passages are candidates in the final experiments. Contriever
+establishes candidate order and serves as a tie-break through stable sorting,
+while the cross-encoder determines the relevance ordering. This stronger control
+is distinct from the initial embedding-only retrieval baseline.
+
+\subsection{Conflict-aware recency reranking}
+Template rules identify the entity and relation requested by the question.
+A conflict is detected when matching facts in the candidate pool have more than
+one distinct parsed value. For fact $f$, the conflict-aware score is
+\begin{equation}
+ s(f,q)=r(f,q)+\lambda\,\frac{n(f)}{n_{\max}}\,I(f,q),
+\end{equation}
+where $r$ is cross-encoder relevance, $n(f)$ is the fact's serial number, and
+$n_{\max}$ is the largest serial number in the context. The indicator $I$ is one
+only when a conflict is detected, the fact matches the queried entity and
+relation, and $r(f,q)\geq 0.5$. The experiment uses $\lambda=0.1$.
+Passages are ranked by their maximum fact score. Newer eligible facts receive
+larger bonuses, but a relevance difference can outweigh the recency bonus.
+Older facts and unrelated statements remain in the selected full passages.
+
+\subsection{Latest-fact consolidation}
+Consolidation operates on the top ten passages selected by fact-relevance
+ranking. It extracts complete facts matching the queried entity and relation,
+groups them by that pair, and retains the largest serial number in each group.
+If no matching fact is recognized, it falls back to the original ten passages.
+Selection uses the question and memory only; reference answers are used for
+evaluation and never for selecting evidence.
+
+Three conditions isolate the evidence supplied to the same generator:
+\begin{enumerate}
+ \item \textbf{Full passages}: the ten fact-relevance-ranked passages.
+ \item \textbf{Extracted facts}: all matching facts in those passages, including
+ older and newer conflicting versions, in passage order and then serial order.
+ \item \textbf{Consolidated facts}: only the newest matching version per group.
+\end{enumerate}
+Unlike recency reranking, consolidation removes superseded matching statements
+from the factual evidence. It can change both evidence length and the set of
+available answers. The three-condition comparison estimates the effect of these
+representations, not a context-length-matched intervention.
+
+\section{Experimental design}
+\subsection{Development and validation}
+SH denotes single-hop questions. SH 32K was used for baseline reproduction,
+method development and debugging. Its context contains 2,310 numbered facts.
+SH 64K was evaluated with frozen rules after the occupation-parser correction;
+its context contains 4,580 facts. Each setting contains one memory context and
+100 questions. Whole-fact packing creates 66 and 132 chunks, respectively,
+with at most 512 tokens per chunk. There is one exact question overlap between
+the two settings. A separate 99-question SH 64K analysis excludes that overlap.
+The settings share benchmark templates, so this is within-family validation.
+
+The earlier paired reranking experiment used 65 archived passages with dialogue
+and timestamp wrappers. The complete-fact experiments use raw fact chunks.
+These representation differences and new generation calls mean that scores from
+different stages are not direct estimates of one isolated change.
+
+\subsection{Evaluation and controls}
+The primary metric is exact match (EM). Following the benchmark evaluator, answer
+normalization lowercases text, removes punctuation and articles, and normalizes
+whitespace. Token-level F1 measures overlap with accepted answers. The evaluator
+also attempts answer-prefix parsing and takes the maximum score across raw and
+parsed outputs and across accepted references. Substring EM and ROUGE-L F1 are
+preserved in the reproducibility package.
+
+Comparisons are paired by question ID, prompt and reference. A fix changes an
+incorrect control answer to a correct treatment answer; a regression is the
+reverse. Identical ordered evidence shares a generated answer across conditions,
+while the request order alternates for differing evidence. Each completed
+response is checkpointed. This reduces duplicated requests and some generation
+variation, but it is not repeated-seed or repeated-provider evaluation.
+
+\section{Results}
+\subsection{Recency reranking was insufficient in the paired experiment}
+The SH 32K fact-relevance control achieves 79\% EM and 80.90\% F1. Conflict-aware
+reranking achieves 61\% EM and 63.40\% F1, fixing two answers and worsening twenty.
+Both conditions select the same ten passage texts for every question, but their
+order differs on 41 questions. The comparison therefore isolates passage ordering
+for the frozen inputs in this run.
+
+On 92 questions where the highest-numbered parsed matching fact could be checked
+against the reference, both methods place its supporting passage in the top ten.
+Rank-one coverage increases from 53/92 to 92/92 under conflict-aware ordering,
+even as answer accuracy decreases. This suggests that emphasizing recent evidence
+by ordering alone was insufficient in this setup. It does not prove a universal
+failure of recency scoring or establish the generator's internal cause of error.
+The simple, ungated general-recency-score mode has no completed 100-question
+evaluation in the preserved experiments.
+
+\subsection{Consolidation improves matched controls}
+Table~\ref{tab:main} reports the complete-fact experiments. On SH 32K,
+consolidation reaches 97\% EM compared with 82\% for full passages, fixing fifteen
+errors without a regression. This is a development result. The occupation-rule
+correction was subsequently checked on one targeted example; that check does not
+change the saved full-run score to 98\%.
+
+\begin{table}[t]
+\centering
+\caption{Within-setting comparisons with complete fact chunks. Values are
+percentages over 100 questions. SH 32K informed development; SH 64K used the
+frozen corrected parser. These controls are not the paper's published baselines.}
+\label{tab:main}
+\input{results_table.tex}
+\end{table}
+
+On SH 64K, full passages achieve 71\% EM, extracted facts retaining all versions
+achieve 74\%, and consolidation achieves 93\%. The 22-percentage-point gain over
+full passages comprises 22 fixes and zero regressions. Relative to extracted
+facts, consolidation produces twenty fixes and one regression. This comparison
+supports the value of resolving conflicts beyond extracting relevant statements.
+
+Excluding the one overlapping question, the full-passage control scores 71/99
+(71.72\%), while consolidation scores 92/99 (92.93\%). There are 21 fixes and no
+regressions, a 21.21-point increase. The gain therefore does not depend on the
+single exactly repeated question. Consolidation has 93.33\% F1 over all 100
+questions and 93.27\% on the non-overlapping subset.
+
+\section{Challenges, fixes and error analysis}
+\subsection{Preserving numbered facts}
+Inspection of SH 32K failures showed that a serial number could end one chunk
+while its statement began the next. The extractor then could not recognize the
+complete numbered update. This affected Maria Amalia's religion at serial 2115
+and the sport associated with the 2009 Six Nations Championship at serial 1386.
+Packing whole numbered facts within the token limit preserved both updates.
+The targeted answers became Church of Greece and association football,
+respectively, matching the references.
+
+The earlier consolidation run scored 94\% versus its 79\% passage control.
+The later 97\% run also changed passage wrappers and regenerated outputs.
+Consequently, the 94\%-to-97\% difference is not attributed solely to chunking.
+The matched within-version comparison in Table~\ref{tab:main} is the cleaner
+evidence for consolidation.
+
+\subsection{Parser coverage and fallback}
+The initial occupation template recognized ``works as'' but not ``works in the
+field of.'' The Sabbatai Zevi example therefore fell back to passages and
+generated the older occupation, rabbi. Supporting the second wording enabled
+selection of the newer serial 1568 and the expected answer, superhero. This rule
+was frozen before SH 64K evaluation.
+
+In SH 64K, 18 questions use fallback. Five of the seven final errors involve
+parser limitations followed by incorrect fallback generation. Four relations are
+unsupported: child, chairperson, employer and official language. A fifth fact
+uses the dataset spelling ``origianl'' for broadcaster, which does not match the
+template's ``original.'' In all five cases, the reference-supporting update was
+already in the rank-one passage. Thus, these are not simply failures to retrieve
+the relevant passage. Unsupported wording prevented explicit consolidation.
+
+\subsection{Reference inconsistencies}
+The other two SH 64K errors follow the newest relevant facts but disagree with
+the references. Red Storm Rising has author Tom Clancy at serial 7 and Torquato
+Tasso at 1219, while its reference remains Tom Clancy. Great Britain's continent
+changes from Europe at 2374 to Asia at 2468, while the reference remains Europe.
+Full-context inspection found no later relevant update in either case. Later
+mentions concern other relations or a different entity. Both questions remain
+errors under official evaluation; the reported EM remains 93\%. These are
+task-rule inconsistencies, not corrections based on real-world truth.
+
+\section{Limitations and conclusion}
+The method relies on benchmark-specific templates and synthetic numbered facts.
+The 100 validation questions share one context and the benchmark family used in
+development. They are not 100 independent memory environments. Exact question
+non-overlap does not establish independence of wording, relations or entities.
+The experiments do not establish performance on multi-hop tasks or unstructured
+real-world memory, and literature-wide novelty has not been established.
+
+Consolidation changes context length and evidence content, and the generator
+remains a hosted model whose alias can change. Temperature zero does not guarantee
+identical outputs. No repeated-run uncertainty estimate is reported. Historical
+package versions and pretrained-model revision IDs were not recorded, limiting
+bit-for-bit regeneration. The archived answers, prompts and evidence support
+deterministic verification of the reported comparisons.
+
+The results show that a recency preference in passage ordering can be insufficient
+even when recent supporting evidence is present. Explicitly selecting the newest
+matching fact before generation improves the matched SH 64K control from 71\%
+to 93\%. The contribution is this tested intervention and the accompanying
+analysis of implementation failures and benchmark discrepancies within a clearly
+bounded setting.
+
+\section*{Code and reproducibility}
+The accompanying project package includes frozen source versions, preserved
+per-question results, an offline audit script, a clean notebook, and optional
+evidence-reconstruction and API-replay scripts. The report's main table is
+generated from archived results by \texttt{scripts/analyze.py}. Optional
+\texttt{scripts/rescore.py} uses unchanged benchmark scoring utilities. New API
+results are written separately and do not replace historical outputs. The
+benchmark source is pinned to commit
+\texttt{538026089d1a8a8eff05121d0db89b388f360eba}.
+The source code, archived results and reproducibility notebook are available at
+\url{https://github.com/yanyuelena11/MemoryAgentBench-RecencyRetrieval}.
+
+\section*{Generative AI disclosure}
+I used OpenAI Codex/ChatGPT to assist with understanding the benchmark, implementing
+and debugging code, operating parts of the Colab workflow, auditing experimental
+outputs, and organizing the report and presentation. Generative AI also helped
+convert the written material into LaTeX using the NeurIPS 2025 style. This
+assistance extended beyond formatting. Experimental claims are tied to preserved
+outputs, and I remain responsible for reviewing the code, results and final text.
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+\end{document}

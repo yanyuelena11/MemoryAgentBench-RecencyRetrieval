@@ -1,0 +1,9 @@
+# Minimal optional dependencies for frozen-evidence API replay and upstream rescoring.
+# Historical Colab versions were not saved. This is not a historical lockfile.
+# Use a fresh virtual environment or Colab runtime; no LangChain/requests pin needed.
+openai
+tiktoken
+numpy
+nltk
+rouge-score
+editdistance

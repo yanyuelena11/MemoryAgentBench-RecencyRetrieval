@@ -1,0 +1,11 @@
+{
+  "purpose": "Environment used to independently rescore preserved outputs during packaging, not the historical Colab environment",
+  "python": "3.14.6",
+  "packages": {
+    "numpy": "2.4.6",
+    "nltk": "3.10.0",
+    "rouge-score": "0.1.2",
+    "tiktoken": "0.14.0",
+    "editdistance": "0.8.1"
+  }
+}

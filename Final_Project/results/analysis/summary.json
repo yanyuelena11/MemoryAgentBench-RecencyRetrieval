@@ -1,0 +1,172 @@
+{
+  "metrics_pct": {
+    "initial-sh32k/retrieval-only": {
+      "questions": 100,
+      "exact_match": 27.0,
+      "f1": 28.566666666666666,
+      "substring_exact_match": 28.0,
+      "rougeL_f1": 28.566666666666666
+    },
+    "initial-sh32k/query-concatenation": {
+      "questions": 100,
+      "exact_match": 29.0,
+      "f1": 30.4,
+      "substring_exact_match": 29.0,
+      "rougeL_f1": 30.4
+    },
+    "paired-sh32k/fact-relevance": {
+      "questions": 100,
+      "exact_match": 79.0,
+      "f1": 80.9,
+      "substring_exact_match": 80.0,
+      "rougeL_f1": 80.9
+    },
+    "paired-sh32k/conflict-recency": {
+      "questions": 100,
+      "exact_match": 61.0,
+      "f1": 63.4,
+      "substring_exact_match": 62.0,
+      "rougeL_f1": 63.4
+    },
+    "consolidation-v1-sh32k/relevant-facts": {
+      "questions": 100,
+      "exact_match": 78.0,
+      "f1": 79.8,
+      "substring_exact_match": 79.0,
+      "rougeL_f1": 79.8
+    },
+    "consolidation-v1-sh32k/consolidated-facts": {
+      "questions": 100,
+      "exact_match": 94.0,
+      "f1": 94.4,
+      "substring_exact_match": 94.0,
+      "rougeL_f1": 94.4
+    },
+    "development-sh32k/full-passages": {
+      "questions": 100,
+      "exact_match": 82.0,
+      "f1": 83.9,
+      "substring_exact_match": 83.0,
+      "rougeL_f1": 83.9,
+      "improved": 0,
+      "worsened": 0
+    },
+    "development-sh32k/relevant-facts": {
+      "questions": 100,
+      "exact_match": 81.0,
+      "f1": 82.4,
+      "substring_exact_match": 82.0,
+      "rougeL_f1": 82.4,
+      "improved": 3,
+      "worsened": 4
+    },
+    "development-sh32k/consolidated-facts": {
+      "questions": 100,
+      "exact_match": 97.0,
+      "f1": 97.0,
+      "substring_exact_match": 97.0,
+      "rougeL_f1": 97.0,
+      "improved": 15,
+      "worsened": 0
+    },
+    "validation-sh64k/full-passages": {
+      "questions": 100,
+      "exact_match": 71.0,
+      "f1": 72.53571428571429,
+      "substring_exact_match": 71.0,
+      "rougeL_f1": 72.53571428571429,
+      "improved": 0,
+      "worsened": 0
+    },
+    "validation-sh64k/relevant-facts": {
+      "questions": 100,
+      "exact_match": 74.0,
+      "f1": 75.41666666666667,
+      "substring_exact_match": 74.0,
+      "rougeL_f1": 75.41666666666667,
+      "improved": 8,
+      "worsened": 5
+    },
+    "validation-sh64k/consolidated-facts": {
+      "questions": 100,
+      "exact_match": 93.0,
+      "f1": 93.33333333333331,
+      "substring_exact_match": 93.0,
+      "rougeL_f1": 93.33333333333331,
+      "improved": 22,
+      "worsened": 0
+    }
+  },
+  "paired": {
+    "query-concatenation": {
+      "improved": 7,
+      "worsened": 5
+    },
+    "conflict-recency": {
+      "completed": 100,
+      "generation_requests": 141,
+      "changed_order": 41,
+      "changed_passage_set": 0,
+      "output_changed": 22,
+      "improved": 2,
+      "worsened": 20,
+      "conflict_detected": 60,
+      "verified_support": 92,
+      "support_rank_improved": 39,
+      "support_rank_worsened": 0
+    },
+    "consolidation-v1-sh32k/relevant-facts": {
+      "improved": 5,
+      "worsened": 6
+    },
+    "consolidation-v1-sh32k/consolidated-facts": {
+      "improved": 15,
+      "worsened": 0
+    },
+    "development-sh32k": {
+      "generation_requests": 259,
+      "fallback_questions": 4,
+      "consolidation_vs_extraction": {
+        "improved": 16,
+        "worsened": 0
+      }
+    },
+    "validation-sh64k": {
+      "generation_requests": 234,
+      "fallback_questions": 18,
+      "consolidation_vs_extraction": {
+        "improved": 20,
+        "worsened": 1
+      },
+      "nonoverlap": {
+        "full-passages": {
+          "questions": 99,
+          "exact_match": 71.71717171717172,
+          "f1": 73.26839826839827,
+          "substring_exact_match": 71.71717171717172,
+          "rougeL_f1": 73.26839826839827,
+          "improved": 0,
+          "worsened": 0
+        },
+        "relevant-facts": {
+          "questions": 99,
+          "exact_match": 74.74747474747475,
+          "f1": 76.17845117845118,
+          "substring_exact_match": 74.74747474747475,
+          "rougeL_f1": 76.17845117845118,
+          "improved": 8,
+          "worsened": 5
+        },
+        "consolidated-facts": {
+          "questions": 99,
+          "exact_match": 92.92929292929293,
+          "f1": 93.26599326599326,
+          "substring_exact_match": 92.92929292929293,
+          "rougeL_f1": 93.26599326599326,
+          "improved": 21,
+          "worsened": 0
+        }
+      }
+    }
+  }
+}

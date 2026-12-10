@@ -1,0 +1,401 @@
+setting,qa_pair_id,question,reference,full_passages,extracted_facts,consolidated_facts,control_exact_match,consolidated_exact_match,fallback,overlaps_sh32k,status
+development-sh32k,factconsolidation_sh_32k_no0,"Based on the provided Knowledge Pool, Which sport is Salem-Keizer Volcanoes associated with? 
+Answer:","[""basketball""]",basketball,basketball,basketball,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no1,"Based on the provided Knowledge Pool, What position does Nick Rimando play? 
+Answer:","[""flanker""]",goalkeeper,goalkeeper,flanker,False,True,False,,Improved
+development-sh32k,factconsolidation_sh_32k_no2,"Based on the provided Knowledge Pool, Which sport is power forward associated with? 
+Answer:","[""rugby""]",rugby,basketball,rugby,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no3,"Based on the provided Knowledge Pool, Which religion is Morris Iemma affiliated with? 
+Answer:","[""Methodism""]",Methodism,Methodism,Methodism,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no4,"Based on the provided Knowledge Pool, Which sport is FC Slutsk associated with? 
+Answer:","[""association football""]",association football,association football,association football,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no5,"Based on the provided Knowledge Pool, What is the capital of United Kingdom? 
+Answer:","[""Rupnagar""]",Rupnagar,Rupnagar,Rupnagar,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no6,"Based on the provided Knowledge Pool, What is the country of citizenship of Dan Christensen? 
+Answer:","[""United States of America""]",United States of America,United States of America,United States of America,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no7,"Based on the provided Knowledge Pool, Who founded Montanism? 
+Answer:","[""Montanus of Phrygia""]",Montanus of Phrygia,Montanus of Phrygia,Montanus of Phrygia,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no8,"Based on the provided Knowledge Pool, Which city did Noel Pemberton Billing work in? 
+Answer:","[""London""]","Washington, D.C.","Washington, D.C.","Washington, D.C.",False,False,False,,Both incorrect
+development-sh32k,factconsolidation_sh_32k_no9,"Based on the provided Knowledge Pool, What is the capital of Papal States? 
+Answer:","[""Rome""]",Watertown,Watertown,Watertown,False,False,False,,Both incorrect
+development-sh32k,factconsolidation_sh_32k_no10,"Based on the provided Knowledge Pool, What is the country of citizenship of Edmund Burke? 
+Answer:","[""Kingdom of Ireland""]",Kingdom of Ireland,Kingdom of Ireland,Kingdom of Ireland,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no11,"Based on the provided Knowledge Pool, What is the country of citizenship of Colin Irwin? 
+Answer:","[""Israel""]",Israel,Israel,Israel,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no12,"Based on the provided Knowledge Pool, Who is the developer of Apple DOS? 
+Answer:","[""Apple Inc.""]",Apple Inc.,Apple Inc.,Apple Inc.,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no13,"Based on the provided Knowledge Pool, Which sport is Gary SouthShore RailCats associated with? 
+Answer:","[""baseball""]",baseball,baseball,baseball,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no14,"Based on the provided Knowledge Pool, Which city was Bachir Gemayel born in? 
+Answer:","[""Beirut""]",Beirut,Beirut,Beirut,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no15,"Based on the provided Knowledge Pool, What is the country of citizenship of Rick Remender? 
+Answer:","[""Italy""]",Italy,Italy,Italy,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no16,"Based on the provided Knowledge Pool, Which sport is Jeff Hornacek associated with? 
+Answer:","[""association football""]",association football,basketball,association football,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no17,"Based on the provided Knowledge Pool, Who is Charles Darwin married to? 
+Answer:","[""Amala Paul""]",Amala Paul,Amala Paul,Amala Paul,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no18,"Based on the provided Knowledge Pool, Who is the author of David Copperfield? 
+Answer:","[""Charles Darwin""]",Charles Darwin,Charles Darwin,Charles Darwin,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no19,"Based on the provided Knowledge Pool, Which religion is Maria Amalia of Naples and Sicily affiliated with? 
+Answer:","[""Church of Greece""]",Church of Greece,Church of Greece,Church of Greece,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no20,"Based on the provided Knowledge Pool, What position does Tony Parker play? 
+Answer:","[""shooting guard""]",shooting guard,shooting guard,shooting guard,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no21,"Based on the provided Knowledge Pool, Which sport is flanker associated with? 
+Answer:","[""rugby""]",rugby union,rugby union,rugby,False,True,False,,Improved
+development-sh32k,factconsolidation_sh_32k_no22,"Based on the provided Knowledge Pool, What language does Federico García Lorca speak? 
+Answer:","[""Spanish""]",Spanish,Spanish,Spanish,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no23,"Based on the provided Knowledge Pool, What is Stephen Crane famous for? 
+Answer:","[""Charlie Hebdo""]",Charlie Hebdo,Charlie Hebdo,Charlie Hebdo.,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no24,"Based on the provided Knowledge Pool, Who is Igor of Kiev married to? 
+Answer:","[""Olga of Kiev""]",Olga of Kiev,Olga of Kiev,Olga of Kiev,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no25,"Based on the provided Knowledge Pool, What is the country of citizenship of Robert Wisdom? 
+Answer:","[""United States of America""]",United States of America,United States of America,United States of America,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no26,"Based on the provided Knowledge Pool, What is the country of citizenship of Renaud Lavillenie? 
+Answer:","[""Ireland""]",Ireland,Ireland,Ireland,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no27,"Based on the provided Knowledge Pool, Which sport is midfielder associated with? 
+Answer:","[""sumo""]",sumo,sumo,sumo,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no28,"Based on the provided Knowledge Pool, What is the country of citizenship of James Badge Dale? 
+Answer:","[""United States of America""]",United States of America,United States of America,United States of America,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no29,"Based on the provided Knowledge Pool, Which sport is Darryl Strawberry associated with? 
+Answer:","[""baseball""]",baseball,baseball,baseball,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no30,"Based on the provided Knowledge Pool, Which company is Apple TV produced by? 
+Answer:","[""Apple Inc.""]",Apple Inc.,Apple Inc.,Apple Inc.,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no31,"Based on the provided Knowledge Pool, Which city is the headquarter of Microsoft located in? 
+Answer:","[""Beverly Hills""]",Beverly Hills,Beverly Hills,Beverly Hills,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no32,"Based on the provided Knowledge Pool, Which religion is Catholic bishop affiliated with? 
+Answer:","[""Catholicism""]",Catholic Church,Catholic Church,Catholicism,False,True,False,,Improved
+development-sh32k,factconsolidation_sh_32k_no33,"Based on the provided Knowledge Pool, Which city did William Holman Hunt die in? 
+Answer:","[""Washington, D.C.""]","Washington, D.C.",London,"Washington, D.C.",True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no34,"Based on the provided Knowledge Pool, What is the country of citizenship of Travis Barker? 
+Answer:","[""United States of America""]",United States of America,United States of America,United States of America,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no35,"Based on the provided Knowledge Pool, Which sport is Burleigh Grimes associated with? 
+Answer:","[""baseball""]",baseball,baseball,baseball,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no36,"Based on the provided Knowledge Pool, Which university was Hrishikesh Mukherjee educated at? 
+Answer:","[""University of Calcutta""]",University of Calcutta,University of Calcutta,University of Calcutta,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no37,"Based on the provided Knowledge Pool, Who is the original broadcaster of Parenthood? 
+Answer:","[""NBC""]",NBC,NBC,NBC,True,True,True,,Both correct
+development-sh32k,factconsolidation_sh_32k_no38,"Based on the provided Knowledge Pool, What position does Lisa Leslie play? 
+Answer:","[""goaltender""]",goaltender,goaltender,goaltender,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no39,"Based on the provided Knowledge Pool, What is the capital of Iran? 
+Answer:","[""Tehran""]",Tehran,Tehran,Tehran,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no40,"Based on the provided Knowledge Pool, Who is the original broadcaster of The Drew Carey Show? 
+Answer:","[""American Broadcasting Company""]",American Broadcasting Company,American Broadcasting Company,American Broadcasting Company,True,True,True,,Both correct
+development-sh32k,factconsolidation_sh_32k_no41,"Based on the provided Knowledge Pool, Who is the chief executive officer of Apple Inc.? 
+Answer:","[""Vijay Mallya""]",Vijay Mallya,Vijay Mallya,Vijay Mallya,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no42,"Based on the provided Knowledge Pool, What kind of work does Sabbatai Zevi do? 
+Answer:","[""superhero""]",rabbi,rabbi,rabbi,False,False,True,,Both incorrect
+development-sh32k,factconsolidation_sh_32k_no43,"Based on the provided Knowledge Pool, What is the country of citizenship of Lionel Richie? 
+Answer:","[""Ghana""]",Ghana,Ghana,Ghana,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no44,"Based on the provided Knowledge Pool, Which religion is Tom Cruise affiliated with? 
+Answer:","[""Scientology""]",Scientology,Scientology,Scientology,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no45,"Based on the provided Knowledge Pool, Which company is Ford F-Series produced by? 
+Answer:","[""Ford Motor Company""]",Ford Motor Company,Ford Motor Company,Ford Motor Company,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no46,"Based on the provided Knowledge Pool, Who is the author of Inuyasha? 
+Answer:","[""Terrance Dicks""]",Terrance Dicks,Terrance Dicks,Terrance Dicks,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no47,"Based on the provided Knowledge Pool, Which continent is San Francisco located in? 
+Answer:","[""Africa""]",Africa,Africa,Africa,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no48,"Based on the provided Knowledge Pool, Which sport is Terry Collins associated with? 
+Answer:","[""baseball""]",baseball,Baseball,Baseball,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no49,"Based on the provided Knowledge Pool, Which sport is 2009 Six Nations Championship associated with? 
+Answer:","[""association football""]",association football,association football,association football,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no50,"Based on the provided Knowledge Pool, What position does Vernon Davis play? 
+Answer:","[""defensive end""]",tight end,defensive end,defensive end,False,True,False,,Improved
+development-sh32k,factconsolidation_sh_32k_no51,"Based on the provided Knowledge Pool, What is the name of the current head of state in Ireland? 
+Answer:","[""Roch Marc Christian Kaboré""]",Roch Marc Christian Kaboré,Roch Marc Christian Kaboré,Roch Marc Christian Kaboré,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no52,"Based on the provided Knowledge Pool, Who performed Past Masters? 
+Answer:","[""Madonna""]",Madonna,Madonna,Madonna,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no53,"Based on the provided Knowledge Pool, Which sport is Imran Khan associated with? 
+Answer:","[""association football""]",association football,association football,association football,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no54,"Based on the provided Knowledge Pool, What is the country of citizenship of Tomoyasu Hotei? 
+Answer:","[""Germany""]",Japan,Japan,Germany,False,True,False,,Improved
+development-sh32k,factconsolidation_sh_32k_no55,"Based on the provided Knowledge Pool, What language does Matti Vanhanen speak? 
+Answer:","[""Finnish""]",Finnish,Finnish,Finnish,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no56,"Based on the provided Knowledge Pool, Who founded Transcendental Meditation movement? 
+Answer:","[""Adalbert of Prague""]",Adalbert of Prague,Adalbert of Prague,Adalbert of Prague,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no57,"Based on the provided Knowledge Pool, What is the name of the current head of state in United States of America? 
+Answer:","[""Connachta""]",Connachta,Connachta,Connachta,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no58,"Based on the provided Knowledge Pool, Who is the developer of AppleScript? 
+Answer:","[""Apple Inc.""]",Apple Inc.,Apple Inc.,Apple Inc.,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no59,"Based on the provided Knowledge Pool, Which continent is Philippines located in? 
+Answer:","[""Asia""]",Asia,Asia,Asia,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no60,"Based on the provided Knowledge Pool, Who is the author of The Great Movies? 
+Answer:","[""John Evelyn""]",John Evelyn,John Evelyn,John Evelyn,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no61,"Based on the provided Knowledge Pool, Which university was Chicago Boys educated at? 
+Answer:","[""Yale University""]",University of Chicago,University of Chicago,Yale University,False,True,False,,Improved
+development-sh32k,factconsolidation_sh_32k_no62,"Based on the provided Knowledge Pool, What is the country of citizenship of Andrew Carnegie? 
+Answer:","[""United Kingdom""]",United States of America,United States of America,United Kingdom,False,True,False,,Improved
+development-sh32k,factconsolidation_sh_32k_no63,"Based on the provided Knowledge Pool, Who is Kristen Bell married to? 
+Answer:","[""Dax Shepard""]",Dax Shepard,Dax Shepard,Dax Shepard,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no64,"Based on the provided Knowledge Pool, What is William Gibson famous for? 
+Answer:","[""Neuromancer""]",Neuromancer,Neuromancer.,Neuromancer.,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no65,"Based on the provided Knowledge Pool, Which religion is Bahawalpur State affiliated with? 
+Answer:","[""Catholic Church""]",Catholic Church,Islam,Catholic Church,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no66,"Based on the provided Knowledge Pool, Who is the chief executive officer of Advanced Micro Devices? 
+Answer:","[""Sundar Pichai""]",Lisa Su,Lisa Su,Sundar Pichai,False,True,False,,Improved
+development-sh32k,factconsolidation_sh_32k_no67,"Based on the provided Knowledge Pool, What is the country of citizenship of Sue Grafton? 
+Answer:","[""Ukraine""]",Ukraine,Ukraine,Ukraine,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no68,"Based on the provided Knowledge Pool, Who is the developer of Internet Explorer 5? 
+Answer:","[""Google""]",Google,Google,Google,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no69,"Based on the provided Knowledge Pool, Who is the author of The Marriage of Figaro? 
+Answer:","[""Thomas Kyd""]",Thomas Kyd,Thomas Kyd,Thomas Kyd,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no70,"Based on the provided Knowledge Pool, Who is the author of The Age of Reason? 
+Answer:","[""Allen Ginsberg""]",Allen Ginsberg,Allen Ginsberg,Allen Ginsberg,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no71,"Based on the provided Knowledge Pool, What language does Daphne du Maurier speak? 
+Answer:","[""Arabic""]",Arabic,Arabic,Arabic,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no72,"Based on the provided Knowledge Pool, Which city is the headquarter of MTV located in? 
+Answer:","[""London""]",London,London,London,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no73,"Based on the provided Knowledge Pool, Who was Malvolio created by? 
+Answer:","[""William Shakespeare""]",William Shakespeare,William Shakespeare,William Shakespeare,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no74,"Based on the provided Knowledge Pool, What type of music does Nat King Cole play? 
+Answer:","[""J-pop""]",horror punk,J-pop,J-pop,False,True,False,,Improved
+development-sh32k,factconsolidation_sh_32k_no75,"Based on the provided Knowledge Pool, Who is the developer of Unreal Tournament 2004? 
+Answer:","[""Epic Games""]",Epic Games,Epic Games,Epic Games,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no76,"Based on the provided Knowledge Pool, Which country was heartland rock created in? 
+Answer:","[""Scotland""]",Scotland,Scotland,Scotland,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no77,"Based on the provided Knowledge Pool, What is the country of citizenship of Cédric Klapisch? 
+Answer:","[""Malaysia""]",France,France,Malaysia,False,True,False,,Improved
+development-sh32k,factconsolidation_sh_32k_no78,"Based on the provided Knowledge Pool, Who founded Jaguar Cars? 
+Answer:","[""Eugène Schneider""]",Peter the Great,William Lyons,Eugène Schneider,False,True,False,,Improved
+development-sh32k,factconsolidation_sh_32k_no79,"Based on the provided Knowledge Pool, Which sport is Sports Interactive associated with? 
+Answer:","[""basketball""]",basketball,basketball,basketball,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no80,"Based on the provided Knowledge Pool, Which country was Sigur Rós created in? 
+Answer:","[""Israel""]",Israel,Israel,Israel,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no81,"Based on the provided Knowledge Pool, Which country was pesäpallo created in? 
+Answer:","[""Philippines""]",Finland,Finland,Philippines,False,True,False,,Improved
+development-sh32k,factconsolidation_sh_32k_no82,"Based on the provided Knowledge Pool, Who was Kinsey Millhone created by? 
+Answer:","[""Sue Grafton""]",Sue Grafton,Sue Grafton,Sue Grafton,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no83,"Based on the provided Knowledge Pool, What is the country of citizenship of Madame du Barry? 
+Answer:","[""Great Britain""]",Great Britain,Great Britain,Great Britain,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no84,"Based on the provided Knowledge Pool, Which language was The Thorn Birds written in? 
+Answer:","[""French""]",French,French,French,True,True,True,,Both correct
+development-sh32k,factconsolidation_sh_32k_no85,"Based on the provided Knowledge Pool, Who is the head coach of Los Angeles FC? 
+Answer:","[""Bob Bradley""]",Bob Bradley,Bob Bradley,Bob Bradley,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no86,"Based on the provided Knowledge Pool, Which company is Buick Regal produced by? 
+Answer:","[""Aston Martin Lagonda""]",Aston Martin Lagonda,Aston Martin Lagonda.,Aston Martin Lagonda.,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no87,"Based on the provided Knowledge Pool, Which religion is Natalie Portman affiliated with? 
+Answer:","[""interdenominational organization""]",interdenominational organization,interdenominational organization,interdenominational organization,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no88,"Based on the provided Knowledge Pool, Who was Finnish created by? 
+Answer:","[""Stirling Silliphanta""]",Stirling Silliphanta,Stirling Silliphanta,Stirling Silliphanta,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no89,"Based on the provided Knowledge Pool, What position does Artur Boruc play? 
+Answer:","[""midfielder""]",goalkeeper,midfielder,midfielder,False,True,False,,Improved
+development-sh32k,factconsolidation_sh_32k_no90,"Based on the provided Knowledge Pool, What is the country of citizenship of Ada Wong? 
+Answer:","[""United States of America""]",United States of America,United States of America,United States of America,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no91,"Based on the provided Knowledge Pool, Who is Lalu Prasad Yadav married to? 
+Answer:","[""Goldust""]",Goldust,Goldust,Goldust,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no92,"Based on the provided Knowledge Pool, Which company is Ford S-Max produced by? 
+Answer:","[""Blue Origin""]",Blue Origin,Blue Origin,Blue Origin,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no93,"Based on the provided Knowledge Pool, Which country was Orkneyinga saga created in? 
+Answer:","[""Iceland""]",Iceland,Iceland,Iceland,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no94,"Based on the provided Knowledge Pool, Which sport is shooting guard associated with? 
+Answer:","[""rugby""]",basketball,basketball,rugby,False,True,False,,Improved
+development-sh32k,factconsolidation_sh_32k_no95,"Based on the provided Knowledge Pool, What is the country of citizenship of Henri Grégoire? 
+Answer:","[""India""]",India,India,India,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no96,"Based on the provided Knowledge Pool, Which city was Constantine VII born in? 
+Answer:","[""Constantinople""]",Constantinople,Constantinople,Constantinople,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no97,"Based on the provided Knowledge Pool, What is the country of citizenship of Wilhelm von Humboldt? 
+Answer:","[""Germany""]",Germany,Germany,Germany,True,True,False,,Both correct
+development-sh32k,factconsolidation_sh_32k_no98,"Based on the provided Knowledge Pool, What is the name of the current head of the South Korea government? 
+Answer:","[""Mauro Carlesse""]",Moon Jae-in,Moon Jae-in,Mauro Carlesse,False,True,False,,Improved
+development-sh32k,factconsolidation_sh_32k_no99,"Based on the provided Knowledge Pool, What position does David Seaman play? 
+Answer:","[""midfielder""]",midfielder,midfielder,midfielder,True,True,False,,Both correct
+validation-sh64k,factconsolidation_sh_64k_no0,"Based on the provided Knowledge Pool, Which language was The New York Times written in?
+Answer:","[""Ancient Greek""]",Ancient Greek,Ancient Greek,Ancient Greek,True,True,True,False,Both correct
+validation-sh64k,factconsolidation_sh_64k_no1,"Based on the provided Knowledge Pool, Who is the author of Hard Times?
+Answer:","[""Martin Luther King Jr.""]",Martin Luther King Jr.,Martin Luther King Jr.,Martin Luther King Jr.,True,True,False,False,Both correct
+validation-sh64k,factconsolidation_sh_64k_no2,"Based on the provided Knowledge Pool, What is the country of citizenship of David Farragut?
+Answer:","[""Denmark""]",United States of America,United States of America,Denmark,False,True,False,False,Improved
+validation-sh64k,factconsolidation_sh_64k_no3,"Based on the provided Knowledge Pool, Who founded Death Eater?
+Answer:","[""Lord Voldemort""]",Lord Voldemort,Lord Voldemort,Lord Voldemort,True,True,False,False,Both correct
+validation-sh64k,factconsolidation_sh_64k_no4,"Based on the provided Knowledge Pool, What is the country of citizenship of Joseph Mitchell?
+Answer:","[""United Kingdom""]",United States of America,United Kingdom,United Kingdom,False,True,False,False,Improved
+validation-sh64k,factconsolidation_sh_64k_no5,"Based on the provided Knowledge Pool, What type of music does Aki Takase play?
+Answer:","[""Carnatic music""]",Carnatic music,Carnatic music,Carnatic music,True,True,False,False,Both correct
+validation-sh64k,factconsolidation_sh_64k_no6,"Based on the provided Knowledge Pool, Which country was Shaman King created in?
+Answer:","[""Greece""]",Greece,Greece,Greece,True,True,False,False,Both correct
+validation-sh64k,factconsolidation_sh_64k_no7,"Based on the provided Knowledge Pool, Which religion is Henry of Blois affiliated with?
+Answer:","[""Church of Scotland""]",Church of Scotland,Church of Scotland,Church of Scotland,True,True,False,False,Both correct
+validation-sh64k,factconsolidation_sh_64k_no8,"Based on the provided Knowledge Pool, What is the original language of The Sky at Night?
+Answer:","[""Filipino""]",Filipino,Filipino,Filipino,True,True,True,False,Both correct
+validation-sh64k,factconsolidation_sh_64k_no9,"Based on the provided Knowledge Pool, Who was Kermit the Frog created by?
+Answer:","[""Hiroshige""]",Hiroshige,Hiroshige,Hiroshige,True,True,False,False,Both correct
+validation-sh64k,factconsolidation_sh_64k_no10,"Based on the provided Knowledge Pool, Which city was Monty Norman born in?
+Answer:","[""London""]",London,London,London,True,True,False,False,Both correct
+validation-sh64k,factconsolidation_sh_64k_no11,"Based on the provided Knowledge Pool, Who is Prince Andrew, Duke of York married to?
+Answer:","[""Mahidol Adulyadej""]","Sarah, Duchess of York","Sarah, Duchess of York",Mahidol Adulyadej,False,True,False,False,Improved
+validation-sh64k,factconsolidation_sh_64k_no12,"Based on the provided Knowledge Pool, Who performed Day Tripper?
+Answer:","[""Madonna""]",Madonna,Madonna,Madonna,True,True,False,False,Both correct
+validation-sh64k,factconsolidation_sh_64k_no13,"Based on the provided Knowledge Pool, Which city did Pablo Picasso work in?
+Answer:","[""Paris""]",Paris,Paris,Paris,True,True,False,False,Both correct
+validation-sh64k,factconsolidation_sh_64k_no14,"Based on the provided Knowledge Pool, Who is the director of CERN?
+Answer:","[""Giorgio Armani""]",Giorgio Armani,Giorgio Armani,Giorgio Armani,True,True,True,False,Both correct
+validation-sh64k,factconsolidation_sh_64k_no15,"Based on the provided Knowledge Pool, Who performed Jane Foster?
+Answer:","[""Natalie Portman""]",Natalie Portman,Natalie Portman,Natalie Portman,True,True,False,False,Both correct
+validation-sh64k,factconsolidation_sh_64k_no16,"Based on the provided Knowledge Pool, Who is the head coach of Burnley F.C.?
+Answer:","[""Jeff Hornacek""]",Jeff Hornacek,Jeff Hornacek,Jeff Hornacek,True,True,False,False,Both correct
+validation-sh64k,factconsolidation_sh_64k_no17,"Based on the provided Knowledge Pool, Who is the original broadcaster of One Life to Live?
+Answer:","[""American Broadcasting Company""]",American Broadcasting Company,American Broadcasting Company,American Broadcasting Company,True,True,True,False,Both correct
+validation-sh64k,factconsolidation_sh_64k_no18,"Based on the provided Knowledge Pool, Who is the author of Red Storm Rising?
+Answer:","[""Tom Clancy""]",Torquato Tasso,Torquato Tasso,Torquato Tasso,False,False,False,False,Both incorrect
+validation-sh64k,factconsolidation_sh_64k_no19,"Based on the provided Knowledge Pool, What is the official language of Soviet Union?
+Answer:","[""French""]",French,French,French,True,True,True,False,Both correct
+validation-sh64k,factconsolidation_sh_64k_no20,"Based on the provided Knowledge Pool, Which continent is Great Britain located in?
+Answer:","[""Europe""]",Asia,Europe,Asia,False,False,False,False,Both incorrect
+validation-sh64k,factconsolidation_sh_64k_no21,"Based on the provided Knowledge Pool, Who founded Sōtō?
+Answer:","[""Dōgen""]",Dōgen,Dōgen,Dōgen,True,True,False,False,Both correct
+validation-sh64k,factconsolidation_sh_64k_no22,"Based on the provided Knowledge Pool, Which country was The Orange County Register created in?
+Answer:","[""United Kingdom""]",United States of America,United States of America,United Kingdom,False,True,False,False,Improved
+validation-sh64k,factconsolidation_sh_64k_no23,"Based on the provided Knowledge Pool, Which sport is racing video game associated with?
+Answer:","[""Australian rules football""]",racing,Australian rules football,Australian rules football,False,True,False,False,Improved
+validation-sh64k,factconsolidation_sh_64k_no24,"Based on the provided Knowledge Pool, What is the country of citizenship of Philip II of Spain?
+Answer:","[""United Kingdom""]",Ireland,Spain,United Kingdom,False,True,False,False,Improved
+validation-sh64k,factconsolidation_sh_64k_no25,"Based on the provided Knowledge Pool, What is Luís de Camões famous for?
+Answer:","[""Os Lusíadas""]",Os Lusíadas,Os Lusíadas.,Os Lusíadas.,True,True,False,False,Both correct
+validation-sh64k,factconsolidation_sh_64k_no26,"Based on the provided Knowledge Pool, Who is Wilma Flintstone's child?
+Answer:","[""Eric Garcetti""]",Pebbles Flintstone,Pebbles Flintstone,Pebbles Flintstone,False,False,True,False,Both incorrect
+validation-sh64k,factconsolidation_sh_64k_no27,"Based on the provided Knowledge Pool, Who is the original broadcaster of General Hospital?
+Answer:","[""American Broadcasting Company""]",American Broadcasting Company,American Broadcasting Company,American Broadcasting Company,True,True,True,False,Both correct
+validation-sh64k,factconsolidation_sh_64k_no28,"Based on the provided Knowledge Pool, Which sport is Erik Spoelstra associated with?
+Answer:","[""basketball""]",basketball,basketball,basketball,True,True,False,False,Both correct
+validation-sh64k,factconsolidation_sh_64k_no29,"Based on the provided Knowledge Pool, Who is the developer of PowerBook G4?
+Answer:","[""Microsoft""]",Microsoft,Microsoft,Microsoft,True,True,False,False,Both correct
+validation-sh64k,factconsolidation_sh_64k_no30,"Based on the provided Knowledge Pool, Which language was Os Lusíadas written in?
+Answer:","[""English""]",English,English,English,True,True,True,False,Both correct
+validation-sh64k,factconsolidation_sh_64k_no31,"Based on the provided Knowledge Pool, Which country was Die Gartenlaube created in?
+Answer:","[""Austrian Empire""]",Austrian Empire,German Empire,Austrian Empire,True,True,False,False,Both correct
+validation-sh64k,factconsolidation_sh_64k_no32,"Based on the provided Knowledge Pool, Which city did Martin Luther King Jr. die in?
+Answer:","[""St Leonards-on-Sea""]",St Leonards-on-Sea,St Leonards-on-Sea,St Leonards-on-Sea,True,True,False,False,Both correct
+validation-sh64k,factconsolidation_sh_64k_no33,"Based on the provided Knowledge Pool, What is the country of citizenship of Sher Bahadur Deuba?
+Answer:","[""Nepal""]",Nepal,Nepal,Nepal,True,True,False,False,Both correct
+validation-sh64k,factconsolidation_sh_64k_no34,"Based on the provided Knowledge Pool, Who is the chief executive officer of Toshiba?
+Answer:","[""Nobuaki Kurumatani""]",Nobuaki Kurumatani,Nobuaki Kurumatani,Nobuaki Kurumatani,True,True,False,False,Both correct
+validation-sh64k,factconsolidation_sh_64k_no35,"Based on the provided Knowledge Pool, Which university was Ilir Meta educated at?
+Answer:","[""Montana State University - Bozeman""]",University of Tirana,Montana State University - Bozeman,Montana State University - Bozeman,False,True,False,False,Improved
+validation-sh64k,factconsolidation_sh_64k_no36,"Based on the provided Knowledge Pool, What is Richard Adams famous for?
+Answer:","[""Watership Down""]",Watership Down,Watership Down.,Watership Down.,True,True,False,False,Both correct
+validation-sh64k,factconsolidation_sh_64k_no37,"Based on the provided Knowledge Pool, Who is the chairperson of General Motors?
+Answer:","[""Yoweri Kaguta Museveni""]",Yoweri Kaguta Museveni,Yoweri Kaguta Museveni,Yoweri Kaguta Museveni,True,True,True,False,Both correct
+validation-sh64k,factconsolidation_sh_64k_no38,"Based on the provided Knowledge Pool, Which continent is Zürich located in?
+Answer:","[""Antarctica""]",Antarctica,Europe,Antarctica,True,True,False,False,Both correct
+validation-sh64k,factconsolidation_sh_64k_no39,"Based on the provided Knowledge Pool, What language does Daphne du Maurier speak?
+Answer:","[""Arabic""]",English,English,Arabic,False,True,False,True,Improved
+validation-sh64k,factconsolidation_sh_64k_no40,"Based on the provided Knowledge Pool, Who is the author of The Andromeda Strain?
+Answer:","[""Multatuli""]",Multatuli,Multatuli,Multatuli,True,True,False,False,Both correct
+validation-sh64k,factconsolidation_sh_64k_no41,"Based on the provided Knowledge Pool, What is the name of the current head of the India government?
+Answer:","[""Narendra Modi""]",Narendra Modi,Narendra Modi,Narendra Modi,True,True,False,False,Both correct
+validation-sh64k,factconsolidation_sh_64k_no42,"Based on the provided Knowledge Pool, What is the country of citizenship of Bibi Andersson?
+Answer:","[""United Kingdom""]",United Kingdom,United Kingdom,United Kingdom,True,True,False,False,Both correct
+validation-sh64k,factconsolidation_sh_64k_no43,"Based on the provided Knowledge Pool, What is the country of citizenship of Felix Aylmer?
+Answer:","[""Denmark""]",United Kingdom,United Kingdom,Denmark,False,True,False,False,Improved
+validation-sh64k,factconsolidation_sh_64k_no44,"Based on the provided Knowledge Pool, Where was Finnair founded?
+Answer:","[""Helsinki""]",Helsinki,Helsinki,Helsinki,True,True,True,False,Both correct
+validation-sh64k,factconsolidation_sh_64k_no45,"Based on the provided Knowledge Pool, Who is the developer of Mortal Kombat X?
+Answer:","[""Blizzard Entertainment""]",NetherRealm Studios,Blizzard Entertainment,Blizzard Entertainment,False,True,False,False,Improved
+validation-sh64k,factconsolidation_sh_64k_no46,"Based on the provided Knowledge Pool, What is the country of citizenship of Kim Tae-hee?
+Answer:","[""United States of America""]",United States of America,United States of America,United States of America,True,True,False,False,Both correct
+validation-sh64k,factconsolidation_sh_64k_no47,"Based on the provided Knowledge Pool, Who is the developer of Windows Server 2008?
+Answer:","[""BlackBerry""]",BlackBerry,BlackBerry,BlackBerry,True,True,False,False,Both correct
+validation-sh64k,factconsolidation_sh_64k_no48,"Based on the provided Knowledge Pool, What is the official language of Kingdom of the Netherlands?
+Answer:","[""Old Turkic""]",Old Turkic,Old Turkic,Old Turkic,True,True,True,False,Both correct
+validation-sh64k,factconsolidation_sh_64k_no49,"Based on the provided Knowledge Pool, What is Colleen McCullough famous for?
+Answer:","[""The Thorn Birds""]",The Thorn Birds,The Thorn Birds,The Thorn Birds,True,True,False,False,Both correct
+validation-sh64k,factconsolidation_sh_64k_no50,"Based on the provided Knowledge Pool, Which religion is John Paul I affiliated with?
+Answer:","[""Church of Scotland""]",Church of Scotland,Church of Scotland,Church of Scotland,True,True,False,False,Both correct
+validation-sh64k,factconsolidation_sh_64k_no51,"Based on the provided Knowledge Pool, Who performed Taxman?
+Answer:","[""Madonna""]",Madonna,Madonna,Madonna,True,True,False,False,Both correct
+validation-sh64k,factconsolidation_sh_64k_no52,"Based on the provided Knowledge Pool, Which city is the headquarter of University of Manchester located in?
+Answer:","[""Manchester""]",Manchester,Manchester,Manchester,True,True,False,False,Both correct
+validation-sh64k,factconsolidation_sh_64k_no53,"Based on the provided Knowledge Pool, Which sport is Texas Legends associated with?
+Answer:","[""cricket""]",basketball,basketball,cricket,False,True,False,False,Improved
+validation-sh64k,factconsolidation_sh_64k_no54,"Based on the provided Knowledge Pool, What is the country of citizenship of Jaime Alguersuari?
+Answer:","[""Brazil""]",Spain,Spain,Brazil,False,True,False,False,Improved
+validation-sh64k,factconsolidation_sh_64k_no55,"Based on the provided Knowledge Pool, Which religion is Alassane Dramane Ouattara affiliated with?
+Answer:","[""Catholic Church""]",Islam,Islam,Catholic Church,False,True,False,False,Improved
+validation-sh64k,factconsolidation_sh_64k_no56,"Based on the provided Knowledge Pool, What position does Andrea Pirlo play?
+Answer:","[""midfielder""]",midfielder,midfielder,midfielder,True,True,False,False,Both correct
+validation-sh64k,factconsolidation_sh_64k_no57,"Based on the provided Knowledge Pool, Which country was association football created in?
+Answer:","[""Italy""]",England,England,Italy,False,True,False,False,Improved
+validation-sh64k,factconsolidation_sh_64k_no58,"Based on the provided Knowledge Pool, What type of music does Big Sean play?
+Answer:","[""country rock""]",country rock,hip hop music,country rock,True,True,False,False,Both correct
+validation-sh64k,factconsolidation_sh_64k_no59,"Based on the provided Knowledge Pool, Which country was bluegrass music created in?
+Answer:","[""Indonesia""]",Indonesia,Indonesia,Indonesia,True,True,False,False,Both correct
+validation-sh64k,factconsolidation_sh_64k_no60,"Based on the provided Knowledge Pool, Which sport is North East Stars associated with?
+Answer:","[""cricket""]",association football,cricket,cricket,False,True,False,False,Improved
+validation-sh64k,factconsolidation_sh_64k_no61,"Based on the provided Knowledge Pool, Who is the chief executive officer of Tesla?
+Answer:","[""Adam Sandler""]",Elon Musk,Adam Sandler,Adam Sandler,False,True,False,False,Improved
+validation-sh64k,factconsolidation_sh_64k_no62,"Based on the provided Knowledge Pool, Who founded Omidyar Network?
+Answer:","[""Pierre Omidyar""]",Pierre Omidyar,Pierre Omidyar,Pierre Omidyar,True,True,False,False,Both correct
+validation-sh64k,factconsolidation_sh_64k_no63,"Based on the provided Knowledge Pool, Which city is the headquarter of Berklee College of Music located in?
+Answer:","[""Boston""]",Boston,Boston,Boston,True,True,False,False,Both correct
+validation-sh64k,factconsolidation_sh_64k_no64,"Based on the provided Knowledge Pool, What is the capital of Czechoslovakia?
+Answer:","[""Przeworsk""]",Przeworsk,Przeworsk,Przeworsk,True,True,False,False,Both correct
+validation-sh64k,factconsolidation_sh_64k_no65,"Based on the provided Knowledge Pool, What is the country of citizenship of Ellen Pompeo?
+Answer:","[""United States of America""]",United States of America,United States of America,United States of America,True,True,False,False,Both correct
+validation-sh64k,factconsolidation_sh_64k_no66,"Based on the provided Knowledge Pool, What is the country of citizenship of Alan Blyth?
+Answer:","[""United Kingdom""]",United Kingdom,United Kingdom,United Kingdom,True,True,False,False,Both correct
+validation-sh64k,factconsolidation_sh_64k_no67,"Based on the provided Knowledge Pool, Who is the author of Satyricon?
+Answer:","[""William Blake""]",Petronius,Petronius,William Blake,False,True,False,False,Improved
+validation-sh64k,factconsolidation_sh_64k_no68,"Based on the provided Knowledge Pool, Who is the original broadcaster of Revenge?
+Answer:","[""British Broadcasting Corporation""]",American Broadcasting Company,American Broadcasting Company,American Broadcasting Company,False,False,True,False,Both incorrect
+validation-sh64k,factconsolidation_sh_64k_no69,"Based on the provided Knowledge Pool, Which university was Stewart Udall educated at?
+Answer:","[""California State University, Long Beach""]",University of Arizona,University of Arizona,"California State University, Long Beach.",False,True,False,False,Improved
+validation-sh64k,factconsolidation_sh_64k_no70,"Based on the provided Knowledge Pool, Who is the chairperson of Aam Aadmi Party?
+Answer:","[""Lamar Alexander""]",Arvind Kejriwal,Arvind Kejriwal,Arvind Kejriwal,False,False,True,False,Both incorrect
+validation-sh64k,factconsolidation_sh_64k_no71,"Based on the provided Knowledge Pool, Who performed Beatles for Sale?
+Answer:","[""Madonna""]",Madonna,The Beatles,Madonna,True,True,False,False,Both correct
+validation-sh64k,factconsolidation_sh_64k_no72,"Based on the provided Knowledge Pool, Which sport is Philippine Basketball Association Draft associated with?
+Answer:","[""basketball""]",basketball,basketball,basketball,True,True,False,False,Both correct
+validation-sh64k,factconsolidation_sh_64k_no73,"Based on the provided Knowledge Pool, What type of music does Archie Shepp play?
+Answer:","[""J-pop""]",J-pop,J-pop,J-pop,True,True,False,False,Both correct
+validation-sh64k,factconsolidation_sh_64k_no74,"Based on the provided Knowledge Pool, What is the capital of El Salvador?
+Answer:","[""San Salvador""]",San Salvador,San Salvador,San Salvador,True,True,False,False,Both correct
+validation-sh64k,factconsolidation_sh_64k_no75,"Based on the provided Knowledge Pool, Who is the employer of Larry Page?
+Answer:","[""University of Edinburgh""]",Google,Google,Google,False,False,True,False,Both incorrect
+validation-sh64k,factconsolidation_sh_64k_no76,"Based on the provided Knowledge Pool, Which university was James Dashner educated at?
+Answer:","[""Brigham Young University""]",Brigham Young University,Brigham Young University,Brigham Young University,True,True,False,False,Both correct
+validation-sh64k,factconsolidation_sh_64k_no77,"Based on the provided Knowledge Pool, Who is the author of Areopagitica?
+Answer:","[""John Milton""]",John Milton,John Milton,John Milton,True,True,False,False,Both correct
+validation-sh64k,factconsolidation_sh_64k_no78,"Based on the provided Knowledge Pool, Who performed Dear Prudence?
+Answer:","[""Madonna""]",The Beatles,The Beatles,Madonna,False,True,False,False,Improved
+validation-sh64k,factconsolidation_sh_64k_no79,"Based on the provided Knowledge Pool, What language does George Boole speak?
+Answer:","[""Spanish""]",Spanish,Spanish,Spanish,True,True,False,False,Both correct
+validation-sh64k,factconsolidation_sh_64k_no80,"Based on the provided Knowledge Pool, Which language was Shahnameh written in?
+Answer:","[""Persian""]",Persian,Persian,Persian,True,True,True,False,Both correct
+validation-sh64k,factconsolidation_sh_64k_no81,"Based on the provided Knowledge Pool, Which sport is Altrincham F.C. associated with?
+Answer:","[""association football""]",association football,association football,association football,True,True,False,False,Both correct
+validation-sh64k,factconsolidation_sh_64k_no82,"Based on the provided Knowledge Pool, Which continent is São Paulo located in?
+Answer:","[""South America""]",South America,South America,South America,True,True,False,False,Both correct
+validation-sh64k,factconsolidation_sh_64k_no83,"Based on the provided Knowledge Pool, Which sport is three-point field goal associated with?
+Answer:","[""basketball""]",basketball,basketball,basketball,True,True,False,False,Both correct
+validation-sh64k,factconsolidation_sh_64k_no84,"Based on the provided Knowledge Pool, What is the country of citizenship of Paul Morley?
+Answer:","[""Ireland""]",Ireland,Ireland,Ireland,True,True,False,False,Both correct
+validation-sh64k,factconsolidation_sh_64k_no85,"Based on the provided Knowledge Pool, Who is Reese Witherspoon's child?
+Answer:","[""James Badge Dale""]",James Badge Dale,James Badge Dale,James Badge Dale,True,True,True,False,Both correct
+validation-sh64k,factconsolidation_sh_64k_no86,"Based on the provided Knowledge Pool, Which sport is Lisbon Lions associated with?
+Answer:","[""baseball""]",baseball,baseball,baseball,True,True,False,False,Both correct
+validation-sh64k,factconsolidation_sh_64k_no87,"Based on the provided Knowledge Pool, Who performed Born This Way Ball?
+Answer:","[""Lady Gaga""]",Lady Gaga,Lady Gaga,Lady Gaga,True,True,False,False,Both correct
+validation-sh64k,factconsolidation_sh_64k_no88,"Based on the provided Knowledge Pool, Which religion is Denis Thatcher affiliated with?
+Answer:","[""Lutheranism""]",Anglicanism,Lutheranism,Lutheranism,False,True,False,False,Improved
+validation-sh64k,factconsolidation_sh_64k_no89,"Based on the provided Knowledge Pool, Who is the author of Rerum Novarum?
+Answer:","[""Leo XIII""]",Leo XIII,Leo XIII,Leo XIII,True,True,False,False,Both correct
+validation-sh64k,factconsolidation_sh_64k_no90,"Based on the provided Knowledge Pool, What position does Manuel Neuer play?
+Answer:","[""linebacker""]",goalkeeper,goalkeeper,linebacker,False,True,False,False,Improved
+validation-sh64k,factconsolidation_sh_64k_no91,"Based on the provided Knowledge Pool, Who is the author of Lonesome Dove?
+Answer:","[""Robert A. Heinlein""]",Robert A. Heinlein,Larry McMurtry,Robert A. Heinlein,True,True,False,False,Both correct
+validation-sh64k,factconsolidation_sh_64k_no92,"Based on the provided Knowledge Pool, Which city did Allan Pinkerton die in?
+Answer:","[""Pune""]",Pune,Pune,Pune,True,True,False,False,Both correct
+validation-sh64k,factconsolidation_sh_64k_no93,"Based on the provided Knowledge Pool, What is the official language of Helsinki?
+Answer:","[""Esperanto""]",Finnish,Finnish,Finnish,False,False,True,False,Both incorrect
+validation-sh64k,factconsolidation_sh_64k_no94,"Based on the provided Knowledge Pool, What is the country of citizenship of Mads Mikkelsen?
+Answer:","[""Denmark""]",Denmark,Denmark,Denmark,True,True,False,False,Both correct
+validation-sh64k,factconsolidation_sh_64k_no95,"Based on the provided Knowledge Pool, Who is the developer of iPad Pro?
+Answer:","[""Google""]",Google,Google,Google,True,True,False,False,Both correct
+validation-sh64k,factconsolidation_sh_64k_no96,"Based on the provided Knowledge Pool, Who is the author of The Vagina Monologues?
+Answer:","[""Eve Ensler""]",Eve Ensler,Eve Ensler,Eve Ensler,True,True,False,False,Both correct
+validation-sh64k,factconsolidation_sh_64k_no97,"Based on the provided Knowledge Pool, Which sport is Montreal Royals associated with?
+Answer:","[""field hockey""]",baseball,baseball,field hockey,False,True,False,False,Improved
+validation-sh64k,factconsolidation_sh_64k_no98,"Based on the provided Knowledge Pool, Where was The Kinks founded?
+Answer:","[""England""]",England,England,England,True,True,True,False,Both correct
+validation-sh64k,factconsolidation_sh_64k_no99,"Based on the provided Knowledge Pool, What is the country of citizenship of Estelle Getty?
+Answer:","[""United States of America""]",United States of America,United States of America,United States of America,True,True,False,False,Both correct

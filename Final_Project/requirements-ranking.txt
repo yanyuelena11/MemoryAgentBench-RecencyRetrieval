@@ -1,0 +1,5 @@
+# Only needed when recomputing rankings (no paid generation in that step).
+-r requirements-replay.txt
+torch
+transformers
+faiss-cpu
