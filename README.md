@@ -59,8 +59,8 @@ All maintained final-project material is under [`Final_Project/`](Final_Project/
 
 The original `DeepSeekMemoryAgentBench.ipynb` and `factconsolidation_sh_results.json` at the repository root are preserved from the initial HW3 baseline submission. Use the new notebook for the final-project workflow.
 
-## Attribution and AI assistance
+## Attribution
 
 This project builds on [MemoryAgentBench](https://github.com/HUST-AI-HYZ/MemoryAgentBench) by Yuanzhe Hu, Yu Wang and Julian McAuley, described in [Evaluating Memory in LLM Agents via Incremental Multi-Turn Interactions](https://arxiv.org/abs/2507.05257).
 
-The original repository supplies the benchmark, prompt templates and evaluation framework. The adapted implementation uses local Contriever embeddings and DeepSeek generation. Vendored upstream files retain their MIT license. Generative AI assisted implementation, debugging, analysis, documentation and LaTeX formatting; the report contains the full disclosure.
+The original repository supplies the benchmark, prompt templates and evaluation framework. The adapted implementation uses local Contriever embeddings and DeepSeek generation. Vendored upstream files retain their MIT license.
