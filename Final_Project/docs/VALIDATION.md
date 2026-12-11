@@ -22,4 +22,4 @@ model downloads. These are documented optional paths, not claims of repeated
 historical accuracy. `configs/analysis_validation_environment.json` records the
 software environment used for the independent metric rescore.
 
-The five-page NeurIPS-style PDF was compiled and its pages visually inspected.
+The revised six-page NeurIPS-style PDF was compiled and all pages visually inspected on 2026-12-11. Related work and contribution framing were checked against MemoryAgentBench v4, MQuAKE, and Mem0; experimental results were unchanged.

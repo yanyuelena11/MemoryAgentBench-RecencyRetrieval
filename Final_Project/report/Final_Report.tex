@@ -29,7 +29,7 @@ results support explicit conflict resolution in this structured benchmark settin
 while template dependence and limited validation constrain broader conclusions.
 \end{abstract}
 
-\section{Research problem and contribution}
+\section{Introduction}
 Agents with persistent memory may encounter multiple statements about the same
 entity that disagree. Semantic relevance identifies statements related to a
 question, but does not determine which version is current. MemoryAgentBench
@@ -46,7 +46,51 @@ comparisons of evidence representations, and an error analysis. This work uses a
 existing benchmark and does not claim a new benchmark, a literature-first
 algorithm, or model-for-model reproduction of the paper's published results.
 
-\section{Baseline and recency-aware methods}
+The independent project contributions are:
+\begin{enumerate}
+ \item An implementation of conflict-gated recency reranking and query-time
+ consolidation, compared with relevance-only ranking under paired evaluation.
+ \item A three-condition experiment separating full passages, extracted matching
+ facts, and newest-fact selection, with SH 32K development and frozen SH 64K
+ validation.
+ \item An auditable diagnosis of chunk-boundary failures, parser coverage gaps,
+ and reference inconsistencies, supported by preserved evidence and outputs.
+\end{enumerate}
+
+\section{Related work}
+\paragraph{Memory evaluation and knowledge updates.}
+MemoryAgentBench evaluates accurate retrieval, test-time learning, long-range
+understanding, and selective forgetting. Its FactConsolidation task constructs
+ordered conflicting facts from MQuAKE edits \citep{hu2025memoryagentbench}.
+MQuAKE evaluates whether knowledge updates propagate to multi-hop answers;
+its MeLLo method uses an external edit memory during iterative answering
+\citep{zhong2023mquake}. This project instead studies single-hop evidence
+selection without editing model weights or claiming multi-hop generalization.
+
+\paragraph{Retrieval and memory consolidation.}
+Contriever learns dense representations through contrastive learning
+\citep{izacard2022contriever}; relevance-based retrieval supplies candidate
+information but does not itself specify which conflicting value is valid.
+Mem0 explicitly extracts, consolidates, and retrieves conversational memories
+\citep{chhikara2025mem0}. Thus, memory consolidation is an established idea.
+The present implementation is narrower: deterministic entity/relation templates
+and serial numbers select evidence at query time. It does not update a persistent
+memory store, and no empirical comparison with Mem0 or MeLLo is claimed.
+
+\paragraph{Position relative to the benchmark.}
+The benchmark already specifies that later serial numbers override earlier
+facts. Appendix K of its fourth arXiv version also compares overwrite prompts
+\citep{hu2025memoryagentbench}. The project therefore does not introduce the
+newest-fact rule or establish that explicit updating is new. It tests a concrete
+implementation of that rule before generation, contrasting passage ordering,
+fact extraction, and consolidation while keeping the generator fixed within
+each paired experiment. Its evidence concerns this controlled intervention,
+not superiority over the benchmark's published systems, whose configurations
+differ. The final whole-fact experiments also omit the earlier dialogue wrappers;
+they are controlled follow-up experiments rather than exact reproductions of
+the benchmark's incremental interaction protocol.
+
+\section{Methodology: baselines and proposed methods}
 \subsection{Initial adapted retrieval baseline}
 The initial baseline splits memory into 512-token chunks, embeds chunks and
 questions with Contriever \citep{izacard2022contriever}, retrieves the top ten
@@ -113,7 +157,7 @@ from the factual evidence. It can change both evidence length and the set of
 available answers. The three-condition comparison estimates the effect of these
 representations, not a context-length-matched intervention.
 
-\section{Experimental design}
+\section{Experiments}
 \subsection{Development and validation}
 SH denotes single-hop questions. SH 32K was used for baseline reproduction,
 method development and debugging. Its context contains 2,310 numbered facts.
